@@ -12,3 +12,4 @@ tests/*.log
 
 .vercel
 .env*
+vercel-deploy.log
