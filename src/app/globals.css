@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-white text-ink font-sans;
+  }
+}
+
+@layer components {
+  /* Tombol persis komponen Figma Button (padding 12px 22px, radius 12, teks 14 SemiBold) */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-[22px] py-3 text-sm font-semibold transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-yellow-500 text-ink hover:bg-yellow-600;
+  }
+  .btn-secondary {
+    @apply btn bg-white text-ink border border-gray-300 hover:bg-gray-100;
+  }
+  .btn-ghost {
+    @apply btn text-ink hover:bg-gray-100;
+  }
+  .btn-dark {
+    @apply btn bg-ink text-white hover:bg-black;
+  }
+  /* Chip persis komponen Figma Chip (padding 8px 16px, radius 999, teks 13 Medium) */
+  .chip {
+    @apply inline-flex items-center rounded-full px-4 py-2 text-[13px] font-medium bg-white border border-gray-300 text-ink cursor-pointer transition-colors;
+  }
+  .chip-active {
+    @apply bg-yellow-100 border-yellow-500;
+  }
+  /* Input persis komponen Figma Input (field tinggi 48, padding 0 16, radius 12, border gray-300) */
+  .field {
+    @apply w-full h-12 rounded-xl border border-gray-300 bg-white px-4 text-sm text-ink placeholder:text-gray-500 focus:outline-none focus:border-yellow-500;
+  }
+  .field-label {
+    @apply block text-[13px] font-medium text-gray-700 mb-2;
+  }
+  .card {
+    @apply bg-white border border-gray-200 rounded-card;
+  }
+}
